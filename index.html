@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arzintec – Desenvolvedora Web</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS: animações ao rolar -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Typed.js: animação de digitação -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6366F1',
+            dark: '#0F172A',
+            light: '#E2E8F0'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .typed-cursor {
+      color: #6366F1;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body class="bg-dark text-light font-sans">
+  <!-- Navbar -->
+  <header class="fixed w-full bg-dark bg-opacity-90 backdrop-blur-sm z-50">
+    <nav class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+      <h1 class="text-2xl font-bold text-primary">Arzintec</h1>
+      <ul class="flex space-x-6 text-sm">
+        <li><a href="#sobre" class="hover:text-primary">Sobre</a></li>
+        <li><a href="#projetos" class="hover:text-primary">Projetos</a></li>
+        <li><a href="#habilidades" class="hover:text-primary">Habilidades</a></li>
+        <li><a href="#contato" class="hover:text-primary">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="h-screen flex flex-col justify-center items-center text-center px-4" data-aos="fade-up" data-aos-duration="1000">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-4">
+      <span id="typed-text"></span>
+    </h2>
+    <p class="text-lg md:text-xl text-gray-400 mb-8">Desenvolvedora Web focada em criar sites modernos e eficientes.</p>
+    <a href="#contato" class="bg-primary text-white px-6 py-3 rounded-xl font-medium hover:scale-105 hover:shadow-lg transition">Entre em Contato</a>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="max-w-6xl mx-auto py-20 px-6" data-aos="fade-right" data-aos-duration="1000">
+    <h3 class="text-3xl font-bold text-primary mb-6">Sobre mim</h3>
+    <p class="text-gray-300 leading-relaxed">
+      Sou desenvolvedora web apaixonada por transformar ideias em experiências digitais.
+      Trabalho com tecnologias modernas como HTML, CSS, JavaScript e frameworks front-end.
+      Acredito que cada site deve ser único, funcional e acessível.
+    </p>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projetos" class="bg-slate-800 py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h3 class="text-3xl font-bold text-primary mb-10" data-aos="fade-up">Projetos</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-dark rounded-xl shadow-lg p-6 hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="100">
+          <h4 class="text-xl font-semibold mb-2">Site de Portfólio</h4>
+          <p class="text-gray-400 mb-4">Site responsivo desenvolvido com HTML, CSS e JS para mostrar trabalhos criativos.</p>
+          <a href="#" class="text-primary hover:underline">Ver projeto →</a>
+        </div>
+        <div class="bg-dark rounded-xl shadow-lg p-6 hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="200">
+          <h4 class="text-xl font-semibold mb-2">Dashboard de Corretores</h4>
+          <p class="text-gray-400 mb-4">Aplicação em JavaScript para controle de desempenho e premiação de corretores.</p>
+          <a href="#" class="text-primary hover:underline">Ver projeto →</a>
+        </div>
+        <div class="bg-dark rounded-xl shadow-lg p-6 hover:scale-105 transition" data-aos="zoom-in" data-aos-delay="300">
+          <h4 class="text-xl font-semibold mb-2">Aplicativo Educacional</h4>
+          <p class="text-gray-400 mb-4">App gamificado voltado para estudantes do ensino médio, com quizzes e desafios.</p>
+          <a href="#" class="text-primary hover:underline">Ver projeto →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades -->
+  <section id="habilidades" class="max-w-6xl mx-auto py-20 px-6">
+    <h3 class="text-3xl font-bold text-primary mb-10" data-aos="fade-up">Habilidades</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="100">HTML5</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="200">CSS3</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="300">JavaScript</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="400">Tailwind CSS</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="500">React</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="600">Node.js</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="700">WordPress</div>
+      <div class="bg-slate-800 rounded-xl p-6 hover:scale-105 transition" data-aos="fade-up" data-aos-delay="800">Firebase</div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="bg-slate-800 py-20 px-6" data-aos="fade-up">
+    <div class="max-w-3xl mx-auto">
+      <h3 class="text-3xl font-bold text-primary mb-8 text-center">Entre em contato</h3>
+      <form action="https://formspree.io/f/SEU_ENDPOINT_AQUI" method="POST" class="space-y-4">
+        <input type="text" name="name" placeholder="Seu nome" required class="w-full p-3 rounded-md bg-dark text-white border border-gray-600 focus:border-primary outline-none">
+        <input type="email" name="_replyto" placeholder="Seu e-mail" required class="w-full p-3 rounded-md bg-dark text-white border border-gray-600 focus:border-primary outline-none">
+        <textarea name="message" placeholder="Sua mensagem" rows="5" required class="w-full p-3 rounded-md bg-dark text-white border border-gray-600 focus:border-primary outline-none"></textarea>
+        <button type="submit" class="w-full bg-primary text-white py-3 rounded-md hover:scale-105 transition">Enviar mensagem</button>
+      </form>
+      <p class="text-center text-gray-400 mt-6">Ou envie um e-mail para: <span class="text-primary">arzitecwork@gmail.com</span></p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="text-center py-6 bg-dark border-t border-gray-700" data-aos="fade-up">
+    <p class="text-gray-500 text-sm">© 2025 Arzintec – Desenvolvedora Web. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Inicialização AOS e Typed.js -->
+  <script>
+    // AOS: animações ao rolar
+    AOS.init({
+      once: true,
+      offset: 100
+    });
+
+    // Typed.js: animação de digitação
+    var typed = new Typed("#typed-text", {
+      strings: [
+        "Olá, eu sou Arzintec",
+        "Desenvolvedora Web",
+        "Criadora de Sites Modernos",
+        "Freelancer"
+      ],
+      typeSpeed: 70,
+      backSpeed: 40,
+      backDelay: 1500,
+      loop: true
+    });
+  </script>
+</body>
+</html>
